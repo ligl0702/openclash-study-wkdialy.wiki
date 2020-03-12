@@ -1,6 +1,10 @@
 本视频参考项目
 https://github.com/vernesong/OpenClash
 
+安装ipk
+`opkg install  luci-app-openclash_0.36.9-beta_all.ipk --force-depends`
+
+
 ClashR内核地址
 https://github.com/frainzy1477/clashrdev/releases
 
