@@ -13,3 +13,7 @@ ssr订阅转换clash托管
 
 `http://127.0.0.1:25500/sub?target=clashr&url=替换encode之后的订阅地址&config=https://raw.githubusercontent.com/lzdnico/subconverteriniexample/master/lhie1.ini`
 
+
+编辑器 Notepad++
+https://notepad-plus-plus.org/downloads/
+
